@@ -4,11 +4,14 @@
 // Keeping it deadpan and boss-sendable makes the last words land harder.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Revision: the first draft trailed off with "and somehow I now own
-// some of it", which buried the punchline. Ending the setup with a full
-// stop and letting "I now own some." stand alone is funnier and shorter.
+// Revision: "I now own some." was clear but flat — owning "some" of an
+// unnamed thing is vague. "I am now, involuntarily, an investor."
+// upgrades the confession into a title the narrator never applied for,
+// and the commas around "involuntarily" make the reader pause on the
+// exact word that turns a delay into a life decision. "Stranger" also
+// beats "man beside me": he had no name, yet he got the money.
 const excuse =
-  "Sorry, the lift stopped between floors and the man beside me chose that exact moment to pitch his crypto startup. I now own some.";
+  "Sorry, the lift stopped between floors and the stranger beside me pitched his crypto startup. I am now, involuntarily, an investor.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", excuse + "\n", "utf8");

@@ -11,8 +11,8 @@ every other entry.
 
 ## The excuse
 
-> Sorry, the lift stopped between floors and the man beside me chose that
-> exact moment to pitch his crypto startup. I now own some.
+> Sorry, the lift stopped between floors and the stranger beside me
+> pitched his crypto startup. I am now, involuntarily, an investor.
 
 ## How it works
 
@@ -30,6 +30,7 @@ Most late excuses blame traffic or an alarm clock. This one tells a
 whole tiny story instead: a stuck lift, a stranger who treats a captive
 audience as a sales opportunity, and a narrator honest enough to admit
 the pitch worked. The delay is only half the joke — the confession at
-the end is the punchline.
+the end is the punchline: not just late, but newly and unwillingly an
+"investor", a title nobody in that lift had earned.
 
 Built for [make.fun](https://make.fun) — referral code `zsgcm8j7`.
